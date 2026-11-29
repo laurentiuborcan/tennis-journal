@@ -2,8 +2,38 @@
   "id": "2026-27",
   "label": "2026/27",
   "status": "active",
-  "lastUpdated": "2026-11-28",
+  "lastUpdated": "2026-11-29",
   "standings": [
+    {
+      "name": "Christopher Debuyst",
+      "ranking": "C30.2",
+      "pts": 9,
+      "played": 5,
+      "wins": 4,
+      "draws": 1,
+      "losses": 0,
+      "diff": 24
+    },
+    {
+      "name": "Alain Braem",
+      "ranking": "C30.3",
+      "pts": 8,
+      "played": 4,
+      "wins": 4,
+      "draws": 0,
+      "losses": 0,
+      "diff": 18
+    },
+    {
+      "name": "Olivier Kasiers",
+      "ranking": "C30.4",
+      "pts": 6,
+      "played": 4,
+      "wins": 3,
+      "draws": 0,
+      "losses": 1,
+      "diff": 14
+    },
     {
       "name": "Xavier Naegel",
       "ranking": "C30.2",
@@ -15,34 +45,14 @@
       "diff": 12
     },
     {
-      "name": "Alain Braem",
-      "ranking": "C30.3",
-      "pts": 6,
-      "played": 3,
-      "wins": 3,
-      "draws": 0,
-      "losses": 0,
-      "diff": 9
-    },
-    {
-      "name": "Christopher Debuyst",
-      "ranking": "C30.2",
+      "name": "Guillaume Lainé",
+      "ranking": "NC",
       "pts": 5,
       "played": 3,
       "wins": 2,
       "draws": 1,
       "losses": 0,
-      "diff": 9
-    },
-    {
-      "name": "Olivier Kasiers",
-      "ranking": "C30.4",
-      "pts": 4,
-      "played": 3,
-      "wins": 2,
-      "draws": 0,
-      "losses": 1,
-      "diff": 9
+      "diff": 5
     },
     {
       "name": "Georges Mensah",
@@ -53,16 +63,6 @@
       "draws": 1,
       "losses": 2,
       "diff": 3
-    },
-    {
-      "name": "Guillaume Lainé",
-      "ranking": "NC",
-      "pts": 3,
-      "played": 2,
-      "wins": 1,
-      "draws": 1,
-      "losses": 0,
-      "diff": 2
     },
     {
       "name": "Julian Van Hille",
@@ -78,21 +78,11 @@
       "name": "Laurentiu Borcan",
       "ranking": "C30.2",
       "pts": 2,
-      "played": 3,
+      "played": 4,
       "wins": 1,
       "draws": 0,
-      "losses": 2,
-      "diff": 5
-    },
-    {
-      "name": "Bruno Ingrassia",
-      "ranking": "C30.5",
-      "pts": 1,
-      "played": 2,
-      "wins": 0,
-      "draws": 1,
-      "losses": 1,
-      "diff": -6
+      "losses": 3,
+      "diff": 2
     },
     {
       "name": "Franco Gueli",
@@ -105,24 +95,14 @@
       "diff": -6
     },
     {
-      "name": "Laurent Gunsbourg",
-      "ranking": "C30.3",
-      "pts": 0,
-      "played": 0,
+      "name": "Bruno Ingrassia",
+      "ranking": "C30.5",
+      "pts": 1,
+      "played": 3,
       "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "diff": 0
-    },
-    {
-      "name": "Jean-Valéry De Reus",
-      "ranking": "NC",
-      "pts": 0,
-      "played": 2,
-      "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 2,
-      "diff": -18
+      "diff": -10
     },
     {
       "name": "Olivier Gatti",
@@ -133,6 +113,26 @@
       "draws": 0,
       "losses": 3,
       "diff": -18
+    },
+    {
+      "name": "Laurent Gunsbourg",
+      "ranking": "C30.3",
+      "pts": 0,
+      "played": 2,
+      "wins": 0,
+      "draws": 0,
+      "losses": 2,
+      "diff": -20
+    },
+    {
+      "name": "Jean-Valéry De Reus",
+      "ranking": "NC",
+      "pts": 0,
+      "played": 3,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "diff": -23
     }
   ],
   "allMatches": [
@@ -237,6 +237,36 @@
       "s1": 5,
       "p2": "Georges Mensah",
       "s2": 5
+    },
+    {
+      "p1": "Jean-Valéry De Reus",
+      "s1": 5,
+      "p2": "Olivier Kasiers",
+      "s2": 10
+    },
+    {
+      "p1": "Christopher Debuyst",
+      "s1": 10,
+      "p2": "Bruno Ingrassia",
+      "s2": 6
+    },
+    {
+      "p1": "Alain Braem",
+      "s1": 10,
+      "p2": "Laurent Gunsbourg",
+      "s2": 1
+    },
+    {
+      "p1": "Laurentiu Borcan",
+      "s1": 5,
+      "p2": "Guillaume Lainé",
+      "s2": 8
+    },
+    {
+      "p1": "Christopher Debuyst",
+      "s1": 13,
+      "p2": "Laurent Gunsbourg",
+      "s2": 2
     }
   ],
   "upcoming": [
@@ -247,34 +277,16 @@
       "p2": "Xavier Naegel"
     },
     {
-      "date": "16/11/2026",
+      "date": "29/11/2026",
       "time": "12:00",
-      "p1": "Jean-Valéry De Reus",
+      "p1": "Christopher Debuyst",
       "p2": "Olivier Kasiers"
     },
     {
-      "date": "19/11/2026",
-      "time": "21:30",
-      "p1": "Christopher Debuyst",
-      "p2": "Bruno Ingrassia"
-    },
-    {
-      "date": "19/11/2026",
-      "time": "21:30",
-      "p1": "Alain Braem",
-      "p2": "Laurent Gunsbourg"
-    },
-    {
-      "date": "23/11/2026",
-      "time": "12:00",
-      "p1": "Laurentiu Borcan",
-      "p2": "Guillaume Lainé"
-    },
-    {
-      "date": "26/11/2026",
-      "time": "21:30",
-      "p1": "Christopher Debuyst",
-      "p2": "Laurent Gunsbourg"
+      "date": "29/11/2026",
+      "time": "15:00",
+      "p1": "Bruno Ingrassia",
+      "p2": "Alain Braem"
     },
     {
       "date": "01/12/2026",
@@ -364,15 +376,22 @@
       "my": 12,
       "opp": 3,
       "result": "win"
+    },
+    {
+      "id": "lm4",
+      "opponent": "Guillaume Lainé",
+      "my": 5,
+      "opp": 8,
+      "result": "loss"
     }
   ],
   "myStats": {
     "points": 2,
-    "played": 3,
+    "played": 4,
     "wins": 1,
     "draws": 0,
-    "losses": 2,
-    "diff": 5,
+    "losses": 3,
+    "diff": 2,
     "ranking": "C30.2"
   }
 }
