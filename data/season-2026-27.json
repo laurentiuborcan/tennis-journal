@@ -2,7 +2,7 @@
   "id": "2026-27",
   "label": "2026/27",
   "status": "active",
-  "lastUpdated": "2026-11-30",
+  "lastUpdated": "2026-12-02",
   "standings": [
     {
       "name": "Christopher Debuyst",
@@ -245,16 +245,16 @@
       "s2": 10
     },
     {
-      "p1": "Christopher Debuyst",
-      "s1": 10,
-      "p2": "Bruno Ingrassia",
-      "s2": 6
-    },
-    {
       "p1": "Alain Braem",
       "s1": 10,
       "p2": "Laurent Gunsbourg",
       "s2": 1
+    },
+    {
+      "p1": "Christopher Debuyst",
+      "s1": 10,
+      "p2": "Bruno Ingrassia",
+      "s2": 6
     },
     {
       "p1": "Laurentiu Borcan",
