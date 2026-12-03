@@ -2,7 +2,7 @@
   "id": "2026-27",
   "label": "2026/27",
   "status": "active",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "standings": [
     {
       "name": "Christopher Debuyst",
@@ -245,16 +245,16 @@
       "s2": 10
     },
     {
-      "p1": "Alain Braem",
-      "s1": 10,
-      "p2": "Laurent Gunsbourg",
-      "s2": 1
-    },
-    {
       "p1": "Christopher Debuyst",
       "s1": 10,
       "p2": "Bruno Ingrassia",
       "s2": 6
+    },
+    {
+      "p1": "Alain Braem",
+      "s1": 10,
+      "p2": "Laurent Gunsbourg",
+      "s2": 1
     },
     {
       "p1": "Laurentiu Borcan",
@@ -295,12 +295,6 @@
       "p2": "Jean-Valéry De Reus"
     },
     {
-      "date": "06/12/2026",
-      "time": "14:30",
-      "p1": "Xavier Naegel",
-      "p2": "Christopher Debuyst"
-    },
-    {
       "date": "07/12/2026",
       "time": "12:00",
       "p1": "Laurentiu Borcan",
@@ -333,8 +327,8 @@
     {
       "date": "18/12/2026",
       "time": "21:00",
-      "p1": "Bruno Ingrassia",
-      "p2": "Alain Braem"
+      "p1": "Jean-Valéry De Reus",
+      "p2": "Bruno Ingrassia"
     },
     {
       "date": "20/12/2026",
